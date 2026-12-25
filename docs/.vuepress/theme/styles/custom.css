@@ -72,3 +72,113 @@
 .vp-home-banner .hero-name {
   text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
 }
+
+/* 首页动效：背景缓慢推拉 + 标题流光 + 内容依次上浮 + 按钮悬停 */
+@media (prefers-reduced-motion: no-preference) {
+  .vp-home-banner {
+    overflow: hidden;
+    /* 背景图改由 ::before 承载，才能做缓慢缩放位移 */
+    background-image: none !important;
+  }
+
+  .vp-home-banner::before {
+    position: absolute;
+    inset: -4%;
+    z-index: 0;
+    pointer-events: none;
+    content: "";
+    background: url("/images/hero-starry.jpg") center / cover no-repeat;
+    animation: plume-hero-drift 26s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  /* 标题：暖金流光渐变文字 */
+  .vp-home-banner .hero-name {
+    color: transparent;
+    text-shadow: none;
+    background: linear-gradient(100deg, #fff8ec 0%, #fff8ec 34%, #ffe2a8 46%, #fff8ec 58%, #fff8ec 100%);
+    background-size: 260% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation:
+      plume-hero-rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both,
+      plume-hero-shimmer 7s ease-in-out 1.4s infinite;
+  }
+
+  .vp-home-banner .hero-tagline {
+    animation: plume-hero-rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) 0.12s both;
+  }
+
+  .vp-home-banner .hero-text {
+    animation: plume-hero-rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) 0.24s both;
+  }
+
+  .vp-home-banner .actions {
+    animation: plume-hero-rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) 0.36s both;
+  }
+
+  /* 按钮：悬停轻微抬起 + 暖色光晕 */
+  .vp-home-banner .vp-button {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  }
+
+  .vp-home-banner .vp-button:hover {
+    transform: translateY(-2px);
+  }
+
+  .vp-home-banner .vp-button.brand:hover {
+    box-shadow: 0 10px 26px rgba(245, 158, 11, 0.42);
+  }
+
+  .vp-home-banner .vp-button.alt:hover {
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+  }
+
+  /* 遮罩透明度轻微呼吸，让画面不那么死板 */
+  .vp-home-banner::after {
+    animation: plume-hero-glow 10s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes plume-hero-drift {
+  0% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.2%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(1%, -0.6%, 0);
+  }
+}
+
+@keyframes plume-hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes plume-hero-shimmer {
+  0%,
+  55% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+@keyframes plume-hero-glow {
+  from {
+    opacity: 0.85;
+  }
+  to {
+    opacity: 1;
+  }
+}
