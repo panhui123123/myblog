@@ -1,51 +1,46 @@
+/* 自定义样式：暖色系主题（奶油杏色） */
+
 :root {
-  /** Brand Colors / 主题颜色 */
+  /* 品牌色：暖橙/琥珀 */
+  --vp-c-brand-1: #b45309;
+  --vp-c-brand-2: #d97706;
+  --vp-c-brand-3: #f59e0b;
+  --vp-c-brand-soft: rgba(245, 158, 11, 0.16);
 
-  /*
-  --vp-c-brand-1: #5086a1;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #8cccd5;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+  /* 页面底色：微微偏暖的奶油白 */
+  --vp-c-bg: #fffbf6;
+  --vp-c-bg-alt: #fbf4ec;
+  --vp-c-bg-elv: #fffbf6;
+  --vp-c-bg-soft: #fbf4ec;
 
-  /** Background Colors / 背景颜色 */
+  /* 文字：暖棕色调，柔和一点 */
+  --vp-c-text-1: #3d2f26;
+  --vp-c-text-2: #6b5647;
+  --vp-c-text-3: #9a8574;
 
-  /*
-  --vp-c-bg: #fff;
-  --vp-c-bg-alt: #f6f6f7;
-  --vp-c-bg-elv: #fff;
-  --vp-c-bg-soft: #f6f6f7;
-  */
-
-  /** Text Colors / 文本颜色 */
-
-  /*
-  --vp-c-text-1: rgba(60, 60, 67);
-  --vp-c-text-2: rgba(60, 60, 67, 0.78);
-  --vp-c-text-3: rgba(60, 60, 67, 0.56);
-  */
+  /* 首页 hero 标题渐变：琥珀到暖橙 */
+  --vp-bg-home-hero-name: linear-gradient(315deg, #b45309 10%, #ea580c 55%, #f59e0b 100%);
+  --vp-c-home-hero-tagline: #7c2d12;
+  --vp-c-home-hero-text: #9a3412;
 }
 
-/** Dark Mode / 深色模式 */
-
+/* 深色模式：暖棕底 + 亮琥珀色 */
 [data-theme="dark"] {
-  /*
-  --vp-c-brand-1: #8cccd5;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #5086a1;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+  --vp-c-brand-1: #fbbf24;
+  --vp-c-brand-2: #f59e0b;
+  --vp-c-brand-3: #d97706;
+  --vp-c-brand-soft: rgba(245, 158, 11, 0.18);
 
-  /*
-  --vp-c-bg: #1b1b1f;
-  --vp-c-bg-alt: #161618;
-  --vp-c-bg-elv: #202127;
-  --vp-c-bg-soft: #202127;
-  */
+  --vp-c-bg: #1c1714;
+  --vp-c-bg-alt: #171310;
+  --vp-c-bg-elv: #241d19;
+  --vp-c-bg-soft: #241d19;
 
-  /*
-  --vp-c-text-1: rgba(255, 255, 245, 0.86);
-  --vp-c-text-2: rgba(235, 235, 245, 0.6);
-  --vp-c-text-3: rgba(235, 235, 245, 0.38);
-  */
+  --vp-c-text-1: rgba(255, 245, 235, 0.9);
+  --vp-c-text-2: rgba(255, 235, 215, 0.68);
+  --vp-c-text-3: rgba(255, 235, 215, 0.44);
+
+  --vp-bg-home-hero-name: linear-gradient(315deg, #fbbf24 15%, #fb923c 60%, #f59e0b 100%);
+  --vp-c-home-hero-tagline: rgba(255, 232, 210, 0.86);
+  --vp-c-home-hero-text: rgba(255, 224, 195, 0.7);
 }

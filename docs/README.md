@@ -3,8 +3,10 @@ pageLayout: home
 config:
   - type: hero
     full: true
-    forceDark: true
-    effect: lightning
+    effect: tint-plate
+    effectConfig:
+      light: '240, 208, 176'
+      dark: '60, 44, 34'
     hero:
       name: 我的博客
       tagline: 基于 VuePress Theme Plume
