@@ -6,8 +6,8 @@ config:
     forceDark: true
     effect: StarrySky
     effectConfig:
-      density: 1.1
-      meteorRate: 1
+      starCount: 140
+      interactive: true
     hero:
       name: 我的博客
       tagline: 基于 VuePress Theme Plume
