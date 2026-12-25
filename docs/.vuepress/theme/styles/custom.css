@@ -44,3 +44,31 @@
   --vp-c-home-hero-tagline: rgba(255, 236, 214, 0.9);
   --vp-c-home-hero-text: rgba(255, 226, 196, 0.74);
 }
+
+/* 首页 banner：真实星空摄影图做背景，文字统一浅色保证可读 */
+.vp-home-banner {
+  --vp-c-text-hero-name: #fff8ec;
+  --vp-c-text-hero-tagline: #ffe7c2;
+  --vp-c-text-hero-text: rgba(255, 238, 216, 0.88);
+
+  --vp-button-alt-text: #fff3e0;
+  --vp-button-alt-bg: rgba(255, 240, 220, 0.14);
+  --vp-button-alt-border: rgba(255, 235, 205, 0.55);
+  --vp-button-alt-hover-text: #ffffff;
+  --vp-button-alt-hover-bg: rgba(255, 240, 220, 0.28);
+  --vp-button-alt-hover-border: rgba(255, 235, 205, 0.85);
+}
+
+/* 左侧加一层深色渐变，让文字更清晰，右侧保留星空与银河 */
+.vp-home-banner::after {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  content: "";
+  background: linear-gradient(90deg, rgba(6, 9, 26, 0.72) 0%, rgba(6, 9, 26, 0.42) 38%, rgba(6, 9, 26, 0.06) 68%, rgba(6, 9, 26, 0) 100%);
+}
+
+.vp-home-banner .hero-name {
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}

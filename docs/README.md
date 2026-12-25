@@ -1,13 +1,11 @@
 ---
 pageLayout: home
 config:
-  - type: hero
-    full: true
-    forceDark: true
-    effect: StarrySky
-    effectConfig:
-      starCount: 140
-      interactive: true
+  - type: banner
+    banner: /images/hero-starry.jpg
+    bannerMask:
+      light: 0.25
+      dark: 0.3
     hero:
       name: 我的博客
       tagline: 基于 VuePress Theme Plume
