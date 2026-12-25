@@ -3,10 +3,11 @@ pageLayout: home
 config:
   - type: hero
     full: true
-    effect: tint-plate
+    forceDark: true
+    effect: StarrySky
     effectConfig:
-      light: '240, 208, 176'
-      dark: '60, 44, 34'
+      density: 1.1
+      meteorRate: 1
     hero:
       name: 我的博客
       tagline: 基于 VuePress Theme Plume
