@@ -1,12 +1,11 @@
 /**
- * View the following documentation for theme configuration
- * - @see https://theme-plume.vuejs.press/config/intro/ Configuration guide
- * - @see https://theme-plume.vuejs.press/config/theme/ Theme configuration items
+ * 站点基础配置
+ * @see https://theme-plume.vuejs.press/config/intro/ 配置说明
+ * @see https://theme-plume.vuejs.press/config/theme/ 主题配置项
  *
- * Please note that modifications to this file will restart the vuepress service.
- * Some configuration updates do not require restarting the vuepress service. It is recommended to configure them in the `.vuepress/config.ts` file.
- *
- * In particular, do not duplicate the same configuration items in both configuration files, as the configuration items in the current file will be overwritten.
+ * 注意：修改本文件会重启 vuepress 服务。
+ * 部分配置项不支持热更新，建议放在本文件中配置。
+ * 同一个配置项不要同时在两个配置文件里写，本文件的配置会覆盖 plume.config.ts。
  */
 
 import { viteBundler } from '@vuepress/bundler-vite'
@@ -15,12 +14,12 @@ import { plumeTheme } from 'vuepress-theme-plume'
 
 export default defineUserConfig({
   base: '/',
-  lang: 'en-US',
-  title: 'My Vuepress Site',
-  description: '',
+  lang: 'zh-CN',
+  title: '我的博客',
+  description: '一个记录技术与生活的个人博客',
 
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: 'https://theme-plume.vuejs.press/favicon-32x32.png' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/plume.svg' }],
   ],
 
   bundler: viteBundler(),

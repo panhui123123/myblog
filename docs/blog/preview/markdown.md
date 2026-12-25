@@ -1,22 +1,23 @@
 ---
-title: Markdown
+title: Markdown 语法示例
 tags:
   - markdown
+  - 示例
 createTime: 2026/12/25 17:32:01
 permalink: /blog/a6pjuraa/
 ---
 
-## h2 Heading
+## 二级标题
 
-### h3 Heading
+### 三级标题
 
-#### h4 Heading
+#### 四级标题
 
-##### h5 Heading
+##### 五级标题
 
-###### h6 Heading
+###### 六级标题
 
-## Horizontal Rules
+## 分隔线
 
 ___
 
@@ -24,80 +25,80 @@ ___
 
 ***
 
-## Typographic replacements
+## 排版替换
 
-Enable typographer option to see result.
+开启 typographer 选项后可以看到替换效果。
 
 (c) (C) (r) (R) (tm) (TM) +-
 
-test.. test... test..... test?..... test!....
+测试.. 测试... 测试..... 测试?..... 测试!....
 
 !!!!!! ???? ,,  -- ---
 
-"Smartypants, double quotes" and 'single quotes'
+“智能双引号” 和 ‘单引号’
 
-## Emphasis
+## 强调
 
-**This is bold text**
+**这是加粗文字**
 
-**This is bold text**
+**这是加粗文字**
 
-*This is italic text*
+*这是斜体文字*
 
-_This is italic text_
+_这是斜体文字_
 
-~~Strikethrough~~
+~~这是删除线~~
 
-## Blockquotes
+## 引用
 
-> Blockquotes can also be nested...
->> ...by using additional greater-than signs right next to each other...
-> > > ...or with spaces between arrows.
+> 引用可以嵌套……
+>> ……只要在括号里连续多写几个大于号……
+> > > ……或者在大于号之间留空格。
 
-## Lists
+## 列表
 
-Unordered
+无序列表
 
-- Create a list by starting a line with `+`, `-`, or `*`
-- Sub-lists are made by indenting 2 spaces:
-  - Marker character change forces new list start:
-    - Ac tristique libero volutpat at
-    - Facilisis in pretium nisl aliquet
-    - Nulla volutpat aliquam velit
-- Very easy!
+- 用 `+`、`-` 或 `*` 开头就能创建列表
+- 缩进 2 个空格可以创建子列表：
+  - 更换标记符号会开启新的列表：
+    - 列表项一
+    - 列表项二
+    - 列表项三
+- 非常简单！
 
-Ordered
+有序列表
 
-1. Lorem ipsum dolor sit amet
-2. Consectetur adipiscing elit
-3. Integer molestie lorem at massa
+1. 第一项内容
+2. 第二项内容
+3. 第三项内容
 
-4. You can use sequential numbers...
-5. ...or keep all the numbers as `1.`
+4. 可以按顺序写数字……
+5. ……也可以全部写成 `1.`
 
-Start numbering with offset:
+从指定数字开始编号：
 
-1. foo
-1. bar
+1. 甲
+1. 乙
 
-## Code
+## 代码
 
-Inline `code`
+行内 `代码`
 
-Indented code
+缩进代码
 
-    // Some comments
-    line 1 of code
-    line 2 of code
-    line 3 of code
+    // 一些注释
+    代码第 1 行
+    代码第 2 行
+    代码第 3 行
 
-Block code "fences"
+围栏代码块
 
 ```
-Sample text here...
+这里是一段示例文本……
 ```
 
-Syntax highlighting
+语法高亮
 
 ``` js
 let foo = function (bar) {
@@ -107,119 +108,119 @@ let foo = function (bar) {
 console.log(foo(5))
 ```
 
-## Tables
+## 表格
 
-| Option | Description                                                               |
-| ------ | ------------------------------------------------------------------------- |
-| data   | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default.    |
-| ext    | extension to be used for dest files.                                      |
+| 选项   | 说明                                         |
+| ------ | -------------------------------------------- |
+| data   | 传给模板的数据文件路径                       |
+| engine | 处理模板所用的引擎，默认使用 Handlebars      |
+| ext    | 目标文件使用的扩展名                         |
 
-Right aligned columns
+右对齐列
 
-| Option |                                                               Description |
-| -----: | ------------------------------------------------------------------------: |
-|   data | path to data files to supply the data that will be passed into templates. |
-| engine |    engine to be used for processing templates. Handlebars is the default. |
-|    ext |                                      extension to be used for dest files. |
+| 选项   |                                         说明 |
+| -----: | -------------------------------------------: |
+|   data |                       传给模板的数据文件路径 |
+| engine |      处理模板所用的引擎，默认使用 Handlebars |
+|    ext |                         目标文件使用的扩展名 |
 
-## Links
+## 链接
 
-[link text](http://dev.nodeca.com)
+[链接文字](http://dev.nodeca.com)
 
-[link with title](http://nodeca.github.io/pica/demo/ "title text!")
+[带标题的链接](http://nodeca.github.io/pica/demo/ "标题文字！")
 
-Autoconverted link https://github.com/nodeca/pica (enable linkify to see)
+自动转换的链接 https://github.com/nodeca/pica （开启 linkify 后可见）
 
-## Images
+## 图片
 
-![Minion](https://octodex.github.com/images/minion.png)
-![Stormtroopocat](https://octodex.github.com/images/stormtroopocat.jpg "The Stormtroopocat")
+![小黄人](https://octodex.github.com/images/minion.png)
+![暴风兵猫](https://octodex.github.com/images/stormtroopocat.jpg "暴风兵猫")
 
-Like links, Images also have a footnote style syntax
+和链接一样，图片也有引用式写法
 
-![Alt text][id]
+![替代文字][id]
 
-With a reference later in the document defining the URL location:
+在文末用一条引用定义图片地址：
 
-[id]: https://octodex.github.com/images/dojocat.jpg  "The Dojocat"
+[id]: https://octodex.github.com/images/dojocat.jpg  "道场猫"
 
-## Plugins
+## 插件
 
-The killer feature of `markdown-it` is very effective support of
-[syntax plugins](https://www.npmjs.org/browse/keyword/markdown-it-plugin).
+`markdown-it` 的杀手级特性是高效支持各种
+[语法插件](https://www.npmjs.org/browse/keyword/markdown-it-plugin)。
 
-### [Emojies](https://github.com/markdown-it/markdown-it-emoji)
+### [表情符号](https://github.com/markdown-it/markdown-it-emoji)
 
-> Classic markup: :wink: :cry: :laughing: :yum:
+> 经典写法：:wink: :cry: :laughing: :yum:
 >
-> Shortcuts (emoticons): :-) :-( 8-) ;)
+> 快捷写法（颜文字）：:-) :-( 8-) ;)
 
-see [how to change output](https://github.com/markdown-it/markdown-it-emoji#change-output) with twemoji.
+查看[如何自定义输出](https://github.com/markdown-it/markdown-it-emoji#change-output)（配合 twemoji）。
 
-### [Subscript](https://github.com/markdown-it/markdown-it-sub) / [Superscript](https://github.com/markdown-it/markdown-it-sup)
+### [下标](https://github.com/markdown-it/markdown-it-sub) / [上标](https://github.com/markdown-it/markdown-it-sup)
 
 - 19^th^
 - H~2~O
 
 ### [\<ins>](https://github.com/markdown-it/markdown-it-ins)
 
-++Inserted text++
+++插入的文字++
 
 ### [\<mark>](https://github.com/markdown-it/markdown-it-mark)
 
-==Marked text==
+==标记的文字==
 
-### [Footnotes](https://github.com/markdown-it/markdown-it-footnote)
+### [脚注](https://github.com/markdown-it/markdown-it-footnote)
 
-Footnote 1 link[^first].
+脚注 1 链接[^first]。
 
-Footnote 2 link[^second].
+脚注 2 链接[^second]。
 
-Inline footnote^[Text of inline footnote] definition.
+行内脚注^[行内脚注的内容]定义。
 
-Duplicated footnote reference[^second].
+重复引用脚注[^second]。
 
-[^first]: Footnote **can have markup**
+[^first]: 脚注**可以包含标记语法**
 
-    and multiple paragraphs.
+    也可以包含多个段落。
 
-[^second]: Footnote text.
+[^second]: 脚注文字。
 
-### [Definition lists](https://github.com/markdown-it/markdown-it-deflist)
+### [定义列表](https://github.com/markdown-it/markdown-it-deflist)
 
-Term 1
+术语一
 
-:   Definition 1
-with lazy continuation.
+:   定义一
+以及懒续行。
 
-Term 2 with *inline markup*
+带*行内标记*的术语二
 
-:   Definition 2
+:   定义二
 
-        { some code, part of Definition 2 }
+        { 一些代码，属于定义二 }
 
-    Third paragraph of definition 2.
+    定义二的第三段。
 
-_Compact style:_
+_紧凑写法：_
 
-Term 1
-  ~ Definition 1
+术语一
+  ~ 定义一
 
-Term 2
-  ~ Definition 2a
-  ~ Definition 2b
+术语二
+  ~ 定义二 a
+  ~ 定义二 b
 
-### [Abbreviations](https://github.com/markdown-it/markdown-it-abbr)
+### [缩写](https://github.com/markdown-it/markdown-it-abbr)
 
-This is HTML abbreviation example.
+这是一个 HTML 缩写示例。
 
-It converts "HTML", but keep intact partial entries like "xxxHTMLyyy" and so on.
+它会把 “HTML” 转换成完整名称，但不会破坏 “xxxHTMLyyy” 这种部分匹配。
 
-*[HTML]: Hyper Text Markup Language
+*[HTML]: 超文本标记语言
 
-### [Custom containers](https://mdit-plugins.github.io/container.html)
+### [自定义容器](https://mdit-plugins.github.io/container.html)
 
 ::: warning
-*here be dragons*
+*前方高能*
 :::

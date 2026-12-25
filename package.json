@@ -2,7 +2,7 @@
   "name": "my-vuepress-site",
   "type": "module",
   "version": "1.0.0",
-  "description": "",
+  "description": "我的个人博客，基于 VuePress Theme Plume",
   "author": "silencepan <silencepan@tencent.com>",
   "license": "MIT",
   "scripts": {

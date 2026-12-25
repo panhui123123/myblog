@@ -1,13 +1,11 @@
 /**
- * See the following documentation for theme configuration
- * - @see https://theme-plume.vuejs.press/config/intro/ Configuration instructions
- * - @see https://theme-plume.vuejs.press/config/theme/ Theme configuration items
+ * 主题配置
+ * @see https://theme-plume.vuejs.press/config/intro/ 配置说明
+ * @see https://theme-plume.vuejs.press/config/theme/ 主题配置项
  *
- * Please note that modifications to this file will not restart the vuepress service, but will take effect through hot updates.
- * However, some configuration items do not support hot updates; please refer to the documentation for details.
- * For configuration items that do not support hot updates, please configure them in the `.vuepress/config.ts` file.
- *
- * In particular, do not duplicate the same configuration items in both configuration files. The configuration items in this file will override those in the `.vuepress/config.ts` file.
+ * 注意：修改本文件不会重启 vuepress 服务，而是通过热更新生效。
+ * 部分配置项不支持热更新，这类配置请放到 `.vuepress/config.ts` 中。
+ * 同一个配置项不要同时在两个配置文件里写，本文件的配置会覆盖 config.ts 中的配置。
  */
 
 import { defineThemeConfig } from 'vuepress-theme-plume'
@@ -15,25 +13,28 @@ import collections from './collections'
 import navbar from './navbar'
 
 /**
+ * 主题配置项
  * @see https://theme-plume.vuejs.press/config/theme/
  */
 export default defineThemeConfig({
-  logo: 'https://theme-plume.vuejs.press/plume.png',
+  // 站点 logo（放在 docs/.vuepress/public/ 下的文件用 /文件名 引用）
+  logo: '/plume.svg',
 
+  // 社交链接，把 link 换成你自己的主页
   social: [
     { icon: 'github', link: '/' },
   ],
 
   /**
+   * 博主信息卡片
    * @see https://theme-plume.vuejs.press/config/theme/#profile
    */
   profile: {
-    avatar: 'https://theme-plume.vuejs.press/plume.png',
-    name: 'My Vuepress Site',
-    description: '',
+    avatar: '/plume.svg',
+    name: '我的博客',
+    description: '记录技术与生活',
   },
 
   navbar,
   collections,
-
 })

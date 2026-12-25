@@ -6,15 +6,15 @@ config:
     forceDark: true
     effect: lightning
     hero:
-      name: Theme Plume
-      tagline: VuePress Next Theme
-      text: A simple, feature-rich, document & blog
+      name: 我的博客
+      tagline: 基于 VuePress Theme Plume
+      text: 一个简洁优雅、功能丰富的个人博客
       actions:
         - theme: brand
-          text: Blog
+          text: 进入博客
           link: /blog/
         - theme: alt
-          text: Github →
+          text: GitHub →
           link: https://github.com/pengzhanbo/vuepress-theme-plume
-title: Home
+title: 首页
 ---
