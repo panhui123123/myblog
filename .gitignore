@@ -6,3 +6,6 @@
 
 .DS_Store
 *.log
+
+# VuePress 加载 TS 配置时生成的临时文件
+**/.vuepress/*.ts.*.mjs
