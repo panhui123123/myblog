@@ -35,6 +35,9 @@ export default defineThemeConfig({
     description: '记录技术与生活',
   },
 
+  // 关闭文章底部的「贡献者」显示（默认会读取 git 提交人，如 silencepan）
+  contributors: false,
+
   navbar,
   collections,
 })
