@@ -4,7 +4,7 @@ tags:
   - 博客
   - 示例
 createTime: 2026/12/26 17:32:01
-permalink: /blog/info/
+permalink: /blog/me/info/
 ---
 
 ## 基本信息
