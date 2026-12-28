@@ -59,14 +59,20 @@
   --vp-button-alt-hover-border: rgba(255, 235, 205, 0.85);
 }
 
-/* 左侧加一层深色渐变，让文字更清晰，右侧保留星空与银河 */
+/* 左侧加一层深色渐变保证文字可读；右上方叠一层月光光晕 */
 .vp-home-banner::after {
   position: absolute;
   inset: 0;
   z-index: 0;
   pointer-events: none;
   content: "";
-  background: linear-gradient(90deg, rgba(6, 9, 26, 0.72) 0%, rgba(6, 9, 26, 0.42) 38%, rgba(6, 9, 26, 0.06) 68%, rgba(6, 9, 26, 0) 100%);
+  background:
+    radial-gradient(32% 34% at 77% 20%, rgba(255, 232, 170, 0.16), transparent 70%),
+    linear-gradient(90deg, rgba(6, 9, 26, 0.6) 0%, rgba(6, 9, 26, 0.32) 38%, rgba(6, 9, 26, 0.04) 68%, rgba(6, 9, 26, 0) 100%);
+}
+
+.vp-home-banner .content {
+  position: relative;
 }
 
 .vp-home-banner .hero-name {
@@ -87,7 +93,7 @@
     z-index: 0;
     pointer-events: none;
     content: "";
-    background: url("/images/hero-starry.jpg") center / cover no-repeat;
+    background: url("/images/hero-anime-sky.jpg") center / cover no-repeat;
     animation: plume-hero-drift 26s ease-in-out infinite alternate;
     will-change: transform;
   }
@@ -139,6 +145,36 @@
   .vp-home-banner::after {
     animation: plume-hero-glow 10s ease-in-out infinite alternate;
   }
+
+  /* 标题右上方的漫画感星芒，一闪一闪 */
+  .vp-home-banner .content::before {
+    position: absolute;
+    top: -108px;
+    left: 60%;
+    font-size: 22px;
+    line-height: 1;
+    color: #ffe9b8;
+    text-shadow: 0 0 14px rgba(255, 225, 160, 0.95);
+    content: "✦";
+    pointer-events: none;
+    animation: plume-sparkle 3.4s ease-in-out infinite;
+  }
+
+  /* 偶尔划过的流星 */
+  .vp-home-banner .content::after {
+    position: absolute;
+    top: -132px;
+    left: 56%;
+    width: 130px;
+    height: 2px;
+    pointer-events: none;
+    content: "";
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 240, 200, 0.85) 55%, #ffffff 100%);
+    border-radius: 999px;
+    filter: drop-shadow(0 0 6px rgba(255, 236, 180, 0.9));
+    opacity: 0;
+    animation: plume-meteor 6.5s linear 1.6s infinite;
+  }
 }
 
 @keyframes plume-hero-drift {
@@ -180,5 +216,36 @@
   }
   to {
     opacity: 1;
+  }
+}
+
+@keyframes plume-sparkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.82) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(12deg);
+  }
+}
+
+@keyframes plume-meteor {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(24deg) scaleX(0.5);
+  }
+  4% {
+    opacity: 1;
+  }
+  18% {
+    opacity: 1;
+    transform: translate3d(220px, 100px, 0) rotate(24deg) scaleX(1);
+  }
+  24%,
+  100% {
+    opacity: 0;
+    transform: translate3d(250px, 114px, 0) rotate(24deg) scaleX(1);
   }
 }

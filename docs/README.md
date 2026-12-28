@@ -2,10 +2,10 @@
 pageLayout: home
 config:
   - type: banner
-    banner: /images/hero-starry.jpg
+    banner: /images/hero-anime-sky.jpg
     bannerMask:
-      light: 0.25
-      dark: 0.3
+      light: 0.12
+      dark: 0.18
     hero:
       name: 我的博客
       tagline: 基于 VuePress Theme Plume
