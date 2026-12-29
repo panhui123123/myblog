@@ -22,7 +22,7 @@ export default defineThemeConfig({
 
   // 社交链接，把 link 换成你自己的主页
   social: [
-    { icon: 'github', link: '/' },
+    { icon: 'github', link: 'https://github.com/panhui123123' },
   ],
 
   /**
@@ -30,9 +30,9 @@ export default defineThemeConfig({
    * @see https://theme-plume.vuejs.press/config/theme/#profile
    */
   profile: {
-    avatar: '/plume.svg',
-    name: '我的博客',
-    description: '记录技术与生活',
+    avatar: '/images/avatar.jpg',
+    name: 'leslie0727的博客',
+    description: '想到什么写什么',
   },
 
   // 关闭文章底部的「贡献者」显示（默认会读取 git 提交人，如 silencepan）
