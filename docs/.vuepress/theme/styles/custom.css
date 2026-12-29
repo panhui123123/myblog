@@ -249,3 +249,10 @@
     transform: translate3d(250px, 114px, 0) rotate(24deg) scaleX(1);
   }
 }
+
+/* 导航栏 logo 改成头像后做成圆形 */
+.vp-navbar-title .title .logo,
+.vp-navbar-title .title img.vp-image {
+  border-radius: 50%;
+  object-fit: cover;
+}

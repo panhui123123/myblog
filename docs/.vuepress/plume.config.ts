@@ -18,7 +18,7 @@ import navbar from './navbar'
  */
 export default defineThemeConfig({
   // 站点 logo（放在 docs/.vuepress/public/ 下的文件用 /文件名 引用）
-  logo: '/plume.svg',
+  logo: '/images/avatar-leslie.jpg',
 
   // 社交链接，把 link 换成你自己的主页
   social: [
@@ -30,7 +30,8 @@ export default defineThemeConfig({
    * @see https://theme-plume.vuejs.press/config/theme/#profile
    */
   profile: {
-    avatar: '/images/avatar.jpg',
+    avatar: '/images/avatar-leslie.jpg',
+    circle: true,
     name: 'leslie0727的博客',
     description: '想到什么写什么',
   },

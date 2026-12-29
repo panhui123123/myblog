@@ -15,7 +15,7 @@ import { plumeTheme } from 'vuepress-theme-plume'
 export default defineUserConfig({
   base: '/',
   lang: 'zh-CN',
-  title: '我的博客',
+  title: 'leslie0727的博客',
   description: '一个记录技术与生活的个人博客',
 
   head: [
