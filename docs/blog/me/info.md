@@ -1,8 +1,8 @@
 ---
 title: 个人信息
 tags:
-  - 博客
-  - 示例
+  - 个人
+  - 基本信息
 createTime: 2026/12/26 17:32:01
 permalink: /blog/me/info/
 ---

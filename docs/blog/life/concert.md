@@ -2,6 +2,9 @@
 title: 演唱会那些事
 createTime: 2026/12/29 15:16:06
 permalink: /blog/life/concert/
+tags:
+  - 生活
+  - 趣事
 ---
 
 ## 契机
