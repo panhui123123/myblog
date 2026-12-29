@@ -37,6 +37,9 @@ export default defineThemeConfig({
   },
 
   // 关闭文章底部的「贡献者」显示（默认会读取 git 提交人，如 silencepan）
+  // 说明：contributors 运行时有效，但主题的 defineThemeConfig 类型声明（ThemeConfig）
+  // 漏了这个字段（它定义在 ThemeOptions 里），所以用 ts-expect-error 忽略该类型报错
+  // @ts-expect-error contributors 属于 ThemeOptions 字段，主题类型定义未包含
   contributors: false,
 
   navbar,
