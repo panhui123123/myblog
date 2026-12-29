@@ -1,7 +1,7 @@
 ---
 title: 牌神之路
 createTime: 2026/12/29 17:01:16
-permalink: /blog/519ltu2o/
+permalink: /blog/life/card/
 tags:
     - 生活
     - 娱乐
