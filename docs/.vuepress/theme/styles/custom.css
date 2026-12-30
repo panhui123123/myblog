@@ -256,3 +256,17 @@
   border-radius: 50%;
   object-fit: cover;
 }
+
+/* 文章详情页浏览量（由 ViewCounter 根组件注入到 .vp-doc-meta） */
+.vp-doc-meta .view-count {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--vp-c-text-2);
+}
+
+.vp-doc-meta .view-count .view-count-icon {
+  width: 14px;
+  height: 14px;
+  color: currentColor;
+}
