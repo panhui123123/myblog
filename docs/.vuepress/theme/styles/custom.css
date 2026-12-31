@@ -294,3 +294,10 @@
   0%, 49% { opacity: 1; }
   50%, 100% { opacity: 0; }
 }
+
+/* 打字机启动前先隐藏主标题，避免首屏先闪出完整标题再被清空重打 */
+@media (prefers-reduced-motion: no-preference) {
+  .vp-home-banner .content .hero-name:not(.hero-typewriter) {
+    visibility: hidden;
+  }
+}
