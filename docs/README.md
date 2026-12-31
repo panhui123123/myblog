@@ -7,8 +7,8 @@ config:
       light: 0.12
       dark: 0.18
     hero:
-      name: 一些关于我
-      tagline: 喜乐悲愁皆归尘土
+      name: 关于我的一些
+      tagline: 虽万千人吾往矣，悄立雁门，绝壁无余字
       text: 此博客主要以个人生活为主，技术版去另一个我
       actions:
         - theme: brand
